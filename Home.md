@@ -1,6 +1,6 @@
 Welcome to the wcag-audit wiki!
 
-DoD's.
+## DoD's.
 
 Deze opdracht is done als:
 
