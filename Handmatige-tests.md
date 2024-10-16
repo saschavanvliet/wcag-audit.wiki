@@ -1,7 +1,20 @@
+# Handmatige testen
+Handmatige testen zijn essentieel bij het waarborgen van de toegankelijkheid en bruikbaarheid van een website. Hoewel geautomatiseerde tools een deel van de problemen kunnen opsporen, kunnen ze niet alles detecteren. Daarom zal ik op deze pagina uitleggen hoe ik de site van mijn basisschool (zaanlands.nl) controleer op testen die een computer wellicht minder goed kan uitvoeren.
+
 ## Keyboard navigatie test
+Tijdens het tabben vielen mij een paar dingen op. Allereerst was het mij telkens niet duidelijk waar ik mij precies bevond op de site. Er kwam geen kleurtje of lijn om een indicatie te geven van waar je was gebleven. Alleen onderin het scherm stond een klein zinnetje waaruit je het kon opmaken. Ik vind dit zeer problematisch, want als je bijvoorbeeld slechtziend bent is dit helemaal niet toegankelijk. Je moet heel erg je best doen om te zien wat je aan het doen bent en waar je op wil gaan klikken. Daarnaast viel het me op dat sommige links niet goed gedefinieerd waren. Zoals de svg van Instagram; Je ziet alleen een vage linknaam waaruit niet echt duidelijk wordt dat het gaat om de Instagram-link van de school. Daarnaast is het irritant voor mensen die bijvoorbeeld een screenreader gebruiken, omdat de hele link inclusief cijfers en letters zal worden voorgelezen. Ten slotte viel het mij op dat sommige namen die gegeven zijn aan bijvoorbeeld een knop helemaal niet overeenkomen met de naam die gegeven is bij de tabfunctie. Zo staat er "onze historie" in plaats van "160 jaar". Zo krijgt iemand verkeerd informatie binnen. Wel heb ik het idee dat de volgorde van de links en knoppen goed chronologisch is in de natuurlijke volgorde van de website. Dit geldt ook als je tab shift gebruikt en dus achteruit gaat tabben.
 
-## screen reader test 
+## Screen reader test 
 
-## interactive elements test 
+## Interactive elements test 
+Deze site scoort slecht op het gebied van de keyboard navigatie test. Je kan dus niet makkelijk met het tabben een knop aanklikken en er wordt niet duidelijk weergegeven dat je je op de link bevindt. De zogeheten 'focusring' is nergens te bekennen. De knoppen hebben onduidelijke beschrijvingen. Kijk maar bijvoorbeeld bij Youtube en Instagram. Daar komt gewoon de volledige naam van de link te staan en dit is niet toegankelijk, want het zorg voor meer verwarring. 
 
-## headings and landmarks 
+## Headings and landmarks 
+Het valt mij op dat er wel gebruik wordt gemaakt van aria-labels, zoals header en footer, maar ik kan nergens een <main> of een <aside> of iets vinden. Er staan namelijk alleen grote stukjes section in beeld die niet eens een goede en duidelijke benaming hebben als je kijkt in de chrome DevTools. Dit is wederom frustrerend voor mensen die een screenreader gebruiken bijvoorbeeld. 
+
+<img width="1440" alt="image" src="https://github.com/user-attachments/assets/56f3abbc-2ca5-4676-bd48-c6aa7acc21d8">
+
+## W3 html validator
+Er waren een paar errors te vinden in de html aan de hand van de w3 html validator. Zo mag je geen 'alt' gebruiken voor een form. Dit kan je namelijk alleen gebruiken voor afbeeldingen. Wat je wel kan gebruiken is een 'aria-label' of een <label>.
+
+<img width="1376" alt="image" src="https://github.com/user-attachments/assets/99f60ade-eee0-46ff-8516-94b17ae272a6">
