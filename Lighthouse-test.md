@@ -9,10 +9,17 @@ Via Google chrome kan je een extensie toevoegen waardoor je elke site kan testen
 ## Wat gaat er fout?
 Er zijn een aantal dingen die niet helemaal kloppen. 
 
-- Background and foreground colors do not have a sufficient contrast ratio.
-- Some elements have a [tabindex] value greater than 0
-- Heading elements are not in a sequentially-descending order
-- Touch targets do not have sufficient size or spacing.
+- Contrast tussen achtergrond- en voorgrondkleuren
+De kleuren hebben niet genoeg contrast, waardoor de tekst moeilijk leesbaar is voor mensen met visuele beperkingen. Het is belangrijk om kleuren te kiezen die voldoen aan de aanbevolen contrastverhouding.
+
+- [tabindex] waarde groter dan 0
+Sommige elementen hebben een tabindex waarde groter dan 0, wat de tabvolgorde kan verstoren. Gebruik tabindex="0" om de natuurlijke volgorde aan te houden.
+
+- Opeenvolgende koptekst-elementen
+De koppen zijn niet in de juiste volgorde geplaatst. Zorg ervoor dat ```<h1>``` gevolgd wordt door ```<h2>```, en zo verder, om de hiërarchie van de inhoud duidelijk te maken.
+
+- Grootte en ruimte van aanraakbare elementen
+Aanraakbare elementen zijn te klein of staan te dicht bij elkaar, wat het moeilijk maakt om ze aan te tikken. Zorg ervoor dat ze minstens 44x44 pixels groot zijn en voldoende ruimte hebben.
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/6096eecb-c1fd-46a4-ad0c-ac3fadbd1e84">
 
