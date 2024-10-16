@@ -39,6 +39,6 @@ Wat mij verder opvalt is dat ik niet een duidelijke chronologische volgorde zie 
 Oplossing: Gebruik de juiste HTML-structuur voor koppen (```<h1>, <h2>```, enz.) en secties (```<main>, <aside>, <header>, <footer>```).
 
 ## W3 html validator
-Er waren een paar errors te vinden in de html aan de hand van de w3 html validator. Zo mag je geen 'alt' gebruiken voor een form. Dit kan je namelijk alleen gebruiken voor afbeeldingen. Wat je wel kan gebruiken is een 'aria-label' of een <label>.
+Er waren een paar errors te vinden in de html aan de hand van de w3 html validator. Zo mag je geen 'alt' gebruiken voor een form. Dit kan je namelijk alleen gebruiken voor afbeeldingen. Wat je wel kan gebruiken is een 'aria-label' of een ```<label>```.
 
 <img width="1376" alt="image" src="https://github.com/user-attachments/assets/99f60ade-eee0-46ff-8516-94b17ae272a6">
