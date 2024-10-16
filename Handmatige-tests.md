@@ -36,7 +36,7 @@ Wat mij verder opvalt is dat ik niet een duidelijke chronologische volgorde zie 
 
 <img width="524" alt="image" src="https://github.com/user-attachments/assets/3ec2861f-3e10-41c5-8670-74110cc341b7">
 
-Oplossing: Gebruik de juiste HTML-structuur voor koppen (<h1>, <h2>, enz.) en secties (<main>, <aside>, <header>, <footer>).
+Oplossing: Gebruik de juiste HTML-structuur voor koppen (```<h1>, <h2>```, enz.) en secties (```<main>, <aside>, <header>, <footer>```).
 
 ## W3 html validator
 Er waren een paar errors te vinden in de html aan de hand van de w3 html validator. Zo mag je geen 'alt' gebruiken voor een form. Dit kan je namelijk alleen gebruiken voor afbeeldingen. Wat je wel kan gebruiken is een 'aria-label' of een <label>.
