@@ -14,9 +14,9 @@ Er zijn een aantal dingen die niet helemaal kloppen.
 - Heading elements are not in a sequentially-descending order
 - Touch targets do not have sufficient size or spacing.
 
-<img width="515" alt="image" src="https://github.com/user-attachments/assets/6096eecb-c1fd-46a4-ad0c-ac3fadbd1e84">
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/6096eecb-c1fd-46a4-ad0c-ac3fadbd1e84">
 
-<img width="526" alt="image" src="https://github.com/user-attachments/assets/77f5d31a-3166-4d7e-a7d8-477f82be2bbd">
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/77f5d31a-3166-4d7e-a7d8-477f82be2bbd">
 
 <img width="504" alt="image" src="https://github.com/user-attachments/assets/21b47abb-7fc1-48ef-90e9-96ad3f427b1e">
 
